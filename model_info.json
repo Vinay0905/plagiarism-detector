@@ -1,0 +1,15 @@
+{
+  "model_name": "GraphCodeBERT Plagiarism Detector",
+  "version": "1.0",
+  "f1_score": 0.95,
+  "base_model": "microsoft/graphcodebert-base",
+  "architecture": "Dual encoder with similarity head",
+  "trained_on": "IR-Plag dataset + synthetic Java/Python code pairs",
+  "embedding_dim": 768,
+  "threshold": 0.5,
+  "supports": ["Java", "Python"],
+  "usage": "See usage.py for inference code",
+  "model_file": "pytorch_model.pth",
+  "author": "Vinay0905",
+  "date": "2026-01-30"
+}
